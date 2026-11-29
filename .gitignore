@@ -1,2 +1,6 @@
 .DS_Store
 .Rhistory
+.venv
+mqlib_zipped_instances
+mqlib_instances
+*.csv
