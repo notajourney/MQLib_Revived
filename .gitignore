@@ -4,3 +4,4 @@
 mqlib_zipped_instances
 mqlib_instances
 *.csv
+__pycache__

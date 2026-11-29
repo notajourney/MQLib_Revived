@@ -94,7 +94,7 @@ from typing import Union, List, Dict
 
 ####----------------------------------------Meta-Parameters----------------------------------------####
 
-MQLIB_EXECUTABLE_PATH = r""
+MQLIB_EXECUTABLE_PATH = r"/home/usr/cloned_projects/MQLib_Revived/bin/MQLib" # TODO: CHANGE THIS TO YOUR EXEC PATH
 MQLIB_WORKING_DIRECTORY =  os.path.dirname(os.path.dirname(MQLIB_EXECUTABLE_PATH)) # Note: we assume mqlib wd is the parent dir of mqlib exec file !
 
 if not MQLIB_EXECUTABLE_PATH:
